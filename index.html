@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Loan Approval System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🏦 Bank Loan Approval System</h1>
+    <p>Binary Tree Based Loan Eligibility Checking</p>
+</header>
+
+<main>
+
+    <!-- Applicant Details -->
+    <section class="card">
+        <h2>Applicant Details</h2>
+
+        <form id="loanForm">
+
+            <label for="name">Applicant Name</label>
+            <input type="text" id="name"
+                   placeholder="Enter applicant name" required>
+
+            <label for="age">Age</label>
+            <input type="number" id="age"
+                   placeholder="Enter age" min="18" max="100" required>
+
+            <label for="income">Monthly Income (₹)</label>
+            <input type="number" id="income"
+                   placeholder="Enter monthly income" min="1" required>
+
+            <label for="emi">Existing Monthly EMI (₹)</label>
+            <input type="number" id="emi"
+                   placeholder="Enter existing EMI" min="0" required>
+
+            <label for="credit">Credit Score</label>
+            <input type="number" id="credit"
+                   placeholder="Enter credit score"
+                   min="300" max="900" required>
+
+            <div class="buttons">
+                <button type="submit">Check Loan Eligibility</button>
+                <button type="button" id="resetBtn" class="reset">
+                    Reset
+                </button>
+            </div>
+
+        </form>
+    </section>
+
+
+    <!-- Result -->
+    <section class="card">
+        <h2>Loan Decision Result</h2>
+
+        <div id="result" class="result">
+            <h3>Waiting for Applicant Details</h3>
+            <p>Enter details to check loan eligibility.</p>
+        </div>
+
+        <div id="decisionPath">
+            Decision path will appear here.
+        </div>
+    </section>
+
+
+    <!-- Binary Decision Tree -->
+    <section class="card">
+        <h2>Binary Decision Tree Visualization</h2>
+
+        <p class="description">
+            Green indicates the selected path.
+            Grey indicates the unselected path.
+        </p>
+
+        <div class="tree-scroll">
+            <div id="tree"></div>
+        </div>
+    </section>
+
+
+    <!-- Traversal -->
+    <section class="card">
+        <h2>Binary Tree Traversal Methods</h2>
+
+        <p>Select a method to see the traversal sequence.</p>
+
+        <div class="buttons traversal-buttons">
+
+            <button type="button" id="preorderBtn">
+                Preorder
+            </button>
+
+            <button type="button" id="inorderBtn">
+                Inorder
+            </button>
+
+            <button type="button" id="postorderBtn">
+                Postorder
+            </button>
+
+        </div>
+
+        <div class="traversal-output">
+            <h3 id="traversalTitle">Traversal Output</h3>
+            <p id="traversalResult">
+                Click any traversal button.
+            </p>
+        </div>
+    </section>
+
+</main>
+
+
+<footer>
+    <p>Bank Loan Approval System</p>
+    <p>Developed using HTML, CSS and JavaScript</p>
+    <p>Binary Tree Traversal Project</p>
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>

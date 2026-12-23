@@ -1,0 +1,266 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    color: #26364a;
+}
+
+header {
+    background: #142b49;
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+}
+
+header h1 {
+    margin: 5px;
+    font-size: 28px;
+}
+
+header p {
+    margin: 10px 0 0;
+}
+
+main {
+    width: 92%;
+    max-width: 1050px;
+    margin: 25px auto;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.09);
+}
+
+h2 {
+    color: #142b49;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 16px;
+}
+
+input {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-top: 7px;
+    border: 1px solid #bdc9d7;
+    border-radius: 6px;
+    font-size: 16px;
+    background: white;
+    color: #26364a;
+}
+
+input:focus {
+    outline: 2px solid #2386d1;
+    border-color: #2386d1;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+button {
+    background: #1675bd;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #09528c;
+}
+
+.reset {
+    background: #687789;
+}
+
+.reset:hover {
+    background: #465568;
+}
+
+/* Result section */
+
+.result {
+    background: #eaf1f8;
+    padding: 18px;
+    border-radius: 8px;
+    margin-top: 15px;
+    overflow-wrap: anywhere;
+}
+
+.result.approved {
+    background: #d9f5e2;
+    color: #145c32;
+}
+
+.result.rejected {
+    background: #ffe0e0;
+    color: #8e2020;
+}
+
+.result.review {
+    background: #fff0d2;
+    color: #79520c;
+}
+
+#decisionPath {
+    line-height: 1.8;
+    margin-top: 15px;
+}
+
+.description {
+    color: #687789;
+}
+
+/* Binary tree */
+
+.tree-scroll {
+    width: 100%;
+    overflow-x: auto;
+    padding: 20px 5px 30px;
+}
+
+#tree {
+    min-width: 850px;
+    display: flex;
+    justify-content: center;
+}
+
+.tree-node {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.node-box {
+    width: 145px;
+    min-height: 65px;
+    padding: 10px;
+    border: 2px solid #3986c7;
+    border-radius: 9px;
+    background: #e8f2fc;
+    color: #173b60;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.node-box.active {
+    background: #bcebc9;
+    border: 3px solid #188344;
+    color: #145c32;
+    opacity: 1;
+}
+
+.node-box.inactive {
+    opacity: 0.35;
+}
+
+.node-box.leaf {
+    background: #fff0d2;
+}
+
+.node-box.leaf.active {
+    background: #bcebc9;
+}
+
+/* Tree branches */
+
+.children {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    padding-top: 30px;
+    position: relative;
+}
+
+.child {
+    position: relative;
+    padding-top: 0;
+}
+
+.child::before {
+    content: "";
+    position: absolute;
+    top: -30px;
+    left: 50%;
+    height: 30px;
+    border-left: 2px solid #9aafc5;
+}
+
+.edge-label {
+    position: absolute;
+    top: -24px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 12px;
+    font-weight: bold;
+    color: #64748b;
+}
+
+/* Traversal output */
+
+.traversal-output {
+    background: #eaf2fc;
+    padding: 18px;
+    margin-top: 20px;
+    border-radius: 8px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+#traversalResult {
+    font-weight: bold;
+    color: #174e7c;
+}
+
+footer {
+    background: #142b49;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+footer p {
+    margin: 7px;
+}
+
+@media(max-width: 600px) {
+
+    main {
+        width: 95%;
+    }
+
+    .card {
+        padding: 16px;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    button {
+        font-size: 13px;
+    }
+}
